@@ -1,0 +1,27 @@
+## Author
+
+-   **Name:** Christopher Salgado
+-   **Email:** [csalg7\@illinois.edu](mailto:csalg7@illinois.edu){.email}
+
+## Purpose
+
+The main use of this application is to allow users to explore and compare ratings of the Pixar films. Users can choose a Pixar film and the graph will display the score from Rotten Tomatoes, Metacritic, and Critics Choice. An additional table is provided to display these scores along with other relevant details about the Pixar films.
+
+## Data
+
+This data is one of the datasets from the 2025 Tidy Tuesday GitHub.
+
+-   number: Order of release
+-   film: Name of the film
+-   release_date: The date the film premiered
+-   run_time: Length of film in minutes
+-   film_rating: Rating based on MPA film rating system
+-   rotten_tomatoes: Score from the website Rotten Tomatoes; scored out of 100
+-   metacritic: Score from the website Metacritic; scored out of 100
+-   cinema_score: Score from the website Cinemascore; scored by grades A, B, C, D, and F
+-   critics_choice: Score from Critics' Choice Movie Awards; scored out of 100
+
+## References
+
+-   [Tidy Tuesday Datasets](https://github.com/rfordatascience/tidytuesday)
+-   [Pixar Films Dataset](https://github.com/rfordatascience/tidytuesday/blob/main/data/2025/2025-03-11/readme.md)
